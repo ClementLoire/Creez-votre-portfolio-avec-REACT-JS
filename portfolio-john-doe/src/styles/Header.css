@@ -1,0 +1,34 @@
+/* Navigation links */
+.nav-link-custom {
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #6c757d;
+  padding: 0.5rem 1rem;
+  transition: all 0.3s ease;
+  position: relative;
+  display: inline-block;
+}
+
+.nav-link-custom:hover {
+  color: #495057;
+  text-decoration: underline;
+}
+
+.nav-link-custom.active {
+  font-weight: 600;
+  color: #0d6efd;
+  text-decoration: underline;
+}
+
+/* Responsive menu mobile */
+@media (max-width: 767px) {
+  .nav-link-custom {
+    display: block;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .nav-link-custom:last-child {
+    border-bottom: none;
+  }
+}
